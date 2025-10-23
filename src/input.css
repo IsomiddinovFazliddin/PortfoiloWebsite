@@ -1,0 +1,54 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap");
+
+@import "tailwindcss";
+
+@theme{
+    --font-Inter: "Inter", sans-serif;
+    --color-grayTitle: #F9FAFB;
+    --color-grayItem: #D1D5DB;
+}
+
+@layer base{
+    a{
+        @apply font-medium text-[16px] leading-[24px] text-grayItem transition-all duration-500 ease-in-out hover:text-gray-400;
+    }
+    i{
+        @apply text-[15px] text-grayItem cursor-pointer transition-all duration-500 ease-in-out hover:text-gray-400;
+    }
+    button{
+        @apply font-medium text-[16px] leading-[24px] text-[#111827] bg-grayTitle rounded-[12px] py-1 px-5 cursor-pointer transition-all duration-500 ease-in-out hover:bg-gray-300 hover:scale-98;
+    }
+    p{
+        @apply font-normal text-[16px] leading-[130%] text-grayItem mb-5;
+    }
+    li{
+        @apply w-[100%] font-normal text-[16px] leading-[130%] text-grayItem mb-5 ml-5 md:w-[45%];
+    }
+    span{
+        @apply font-medium text-[14px] leading-[24px] text-grayItem bg-[#374151] py-1.5 px-4 rounded-[15px];
+    }
+    h1{
+        @apply font-bold text-[36px] leading-[100%] text-grayTitle sm:text-[46px] md:text-[60px] mb-5;
+    }
+    h2{
+        @apply font-semibold text-[24px] leading-[32px] tracking-[-2px] text-grayItem sm:text-[30px] mb-5;
+    }
+    h3{
+        @apply font-semibold text-[18px] leading-[28px] text-grayTitle sm:text-[20px];
+    }
+    h4{
+        @apply font-normal text-[18px] leading-[28px] text-grayItem sm:text-[20px] mt-5;
+    }
+    h5{
+        @apply font-normal text-[16px] leading-[24px] text-grayItem sm:text-[18px] sm:leading-[28px];
+    }
+    h6{
+        @apply font-normal text-[14px] leading-[20px] text-grayItem mt-2;
+    }
+}
+
+@layer components{
+    .flex-still{
+        @apply flex justify-between items-center gap-5;
+    }
+}
